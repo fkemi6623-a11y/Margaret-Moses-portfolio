@@ -229,6 +229,25 @@ footer span{color:var(--accent);}
 @media(max-width:900px){.phone-grid{grid-template-columns:repeat(2,1fr);gap:28px;}.phone-mockup{width:180px;}}
 @media(max-width:500px){.phone-grid{grid-template-columns:1fr;}.phone-mockup{width:200px;}}
 
+
+
+/* BOTTOM CTA */
+#bottom-cta{
+  background:linear-gradient(135deg,var(--warm-beige) 0%,var(--accent-light) 100%);
+  text-align:center;padding:100px 64px;position:relative;overflow:hidden;
+}
+.bottom-cta-blob{
+  position:absolute;width:500px;height:500px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,169,110,0.22) 0%,transparent 70%);
+  top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;
+}
+#bottom-cta .section-label{color:var(--accent);justify-content:center;}
+#bottom-cta .section-label::after{display:none;}
+#bottom-cta .section-title{color:var(--charcoal);margin-bottom:16px;}
+.bottom-cta-sub{font-size:1rem;color:var(--stone);max-width:500px;margin:0 auto 40px;line-height:1.8;}
+.bottom-cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+@media(max-width:600px){#bottom-cta{padding:80px 24px;}.bottom-cta-btns{flex-direction:column;align-items:center;}}
+
 /* ANIMATIONS */
 .fade-up{opacity:0;transform:translateY(28px);transition:opacity 0.65s ease,transform 0.65s ease;}
 .fade-up.visible{opacity:1;transform:translateY(0);}
@@ -249,7 +268,7 @@ footer span{color:var(--accent);}
     <li><a href="#services">Services</a></li>
     <li><a href="#portfolio">Work</a></li>
     <li><a href="#testimonials">Reviews</a></li>
-    <li><a href="https://calendly.com/mosesmargaret91" target="_blank" class="nav-book">Book a Call</a></li>
+    <li><a href="https://calendly.com/moses-margaret/discovery-call-with-margaret" target="_blank" class="nav-book">Book a Call</a></li>
   </ul>
   <button class="hamburger" onclick="toggleMenu()" aria-label="Open Menu">
     <span></span><span></span><span></span>
@@ -260,7 +279,7 @@ footer span{color:var(--accent);}
   <a href="#services" onclick="toggleMenu()">Services</a>
   <a href="#portfolio" onclick="toggleMenu()">Work</a>
   <a href="#testimonials" onclick="toggleMenu()">Reviews</a>
-  <a href="https://calendly.com/mosesmargaret91" target="_blank" onclick="toggleMenu()">Book a Free Call</a>
+  <a href="https://calendly.com/moses-margaret/discovery-call-with-margaret" target="_blank" onclick="toggleMenu()">Book a Free Call</a>
 </div>
 
 <!-- HERO -->
@@ -279,7 +298,7 @@ footer span{color:var(--accent);}
       <span class="role-pill">🎬 Video Editor</span>
     </div>
     <div class="hero-actions">
-      <a href="https://calendly.com/mosesmargaret91" target="_blank" class="btn-gold">📅 Book a Free Call</a>
+      <a href="https://calendly.com/moses-margaret/discovery-call-with-margaret" target="_blank" class="btn-gold">📅 Book a Free Discovery Call</a>
       <a href="#portfolio" class="btn-dark">View My Work</a>
     </div>
   </div>
@@ -601,6 +620,22 @@ footer span{color:var(--accent);}
   </div>
 </section>
 
+
+
+<!-- BOTTOM CTA -->
+<section id="bottom-cta">
+  <div class="bottom-cta-blob"></div>
+  <div style="position:relative;z-index:1;">
+    <div class="section-label">Ready to Get Started?</div>
+    <h2 class="section-title">Your time is <em>too valuable</em> to spend on tasks you can delegate.</h2>
+    <p class="bottom-cta-sub">Let me take the content, inbox, and admin work off your plate so you can focus on what you do best. Book a free call and let's figure out exactly how I can help.</p>
+    <div class="bottom-cta-btns">
+      <a href="https://calendly.com/moses-margaret/discovery-call-with-margaret" target="_blank" class="btn-gold">📅 Schedule a Call with Me</a>
+      <a href="mailto:mosesmargaret91@gmail.com" class="btn-dark">✉️ Send an Email Instead</a>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact">
   <div class="contact-bg-glow"></div>
@@ -612,7 +647,7 @@ footer span{color:var(--accent);}
     </p>
     <div class="contact-promise">📞 Free 30-minute discovery call. No pressure, no commitment.</div>
     <div class="cta-btns">
-      <a href="https://calendly.com/mosesmargaret91" target="_blank" class="btn-gold">📅 Schedule a Free Consultation</a>
+      <a href="https://calendly.com/moses-margaret/discovery-call-with-margaret" target="_blank" class="btn-gold">📅 Schedule a Free Consultation</a>
       <a href="mailto:mosesmargaret91@gmail.com" class="btn-outline-light">✉️ Send Me an Email</a>
     </div>
     <div class="contact-info-row">
@@ -624,7 +659,7 @@ footer span{color:var(--accent);}
         <span class="ci-icon">💼</span>
         <div><span class="ci-label">LinkedIn</span><span class="ci-value">linkedin.com/in/margaretoluwabusayomi</span></div>
       </a>
-      <a href="https://calendly.com/mosesmargaret91" target="_blank" class="contact-info-card">
+      <a href="https://calendly.com/moses-margaret/discovery-call-with-margaret" target="_blank" class="contact-info-card">
         <span class="ci-icon">📅</span>
         <div><span class="ci-label">Book a Call</span><span class="ci-value">calendly.com/mosesmargaret91</span></div>
       </a>
